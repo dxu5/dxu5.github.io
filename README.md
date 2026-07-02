@@ -19,11 +19,12 @@ npm run preview    # serve the built site locally
 
 ## Deploy to dxu5.github.io
 
-The build is fully static (relative asset paths), so:
+This repo **is** [`dxu5/dxu5.github.io`](https://github.com/dxu5/dxu5.github.io).
+Every push to `main` triggers the GitHub Actions workflow
+(`.github/workflows/deploy.yml`), which builds the site and deploys it to
+GitHub Pages at https://dxu5.github.io/ — no manual steps.
 
-1. `npm run build`
-2. Copy the **contents** of `dist/` into the root of the `dxu5/dxu5.github.io` repo
-3. Commit and push — GitHub Pages serves it at https://dxu5.github.io/
+The old 2022 site is preserved on the `master` branch.
 
 ## Editing content
 
